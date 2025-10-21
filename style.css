@@ -9,14 +9,14 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
   background-color: #f3f4f6;
-  color: #222;
+  color: #050505;
 }
 
 /* ===== Header ===== */
 header {
   width: 100%;
   height: 80px;
-  background-color: #1e293b;
+  background-color: #0c0c0c;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -54,7 +54,7 @@ header {
 }
 
 .nav a:hover {
-  color: #00bcd4;
+  color: #080808;
 }
 
 /* ===== Sections Common ===== */
@@ -68,7 +68,7 @@ section {
   align-items: center;
   justify-content: center;
   gap: 100px;
-  background: linear-gradient(to right, #0f172a, #1e293b);
+  background: linear-gradient(to right, #062b4e, #1b6ff7);
   color: white;
   height: 650px;
 }
@@ -90,7 +90,7 @@ section {
 }
 
 .home-text button {
-  background-color: #00bcd4;
+  background-color: #e6e20e;
   border: none;
   padding: 10px 25px;
   color: white;
@@ -100,7 +100,7 @@ section {
 }
 
 .home-text button:hover {
-  background-color: #0098b3;
+  background-color: #150842;
 }
 
 .home-image img {
@@ -110,7 +110,7 @@ section {
 
 /* ===== About Section ===== */
 .about-section {
-  background-color: #ffffff;
+  background-color: #0f5ca5;
   height: 600px;
   display: flex;
   align-items: center;
@@ -164,11 +164,11 @@ section {
 }
 
 .box {
-  background: white;
+  background: rgb(82, 12, 72);
   padding: 20px;
-  width: 220px;
+   width: 220px;
   border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 6px rgba(10, 169, 231, 0.1);
 }
 
 .box h3 {
